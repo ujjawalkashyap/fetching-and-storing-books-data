@@ -1,0 +1,3 @@
+# Ignore log directory and all its contents
+logs/
+git rm --cached logs/ -r
